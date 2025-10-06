@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Conect - Video Games</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Quantico:ital,wght@0,400;0,700;1,400;1,700&family=Russo+One&family=Michroma&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="cyber-header fixed-top-bar">
+        <div class="header-left"></div>
+        <img src="cyber-conect-text-logo.png" alt="Nome da Loja Cyber Conect" class="store-name-image">
+        <div class="header-right">
+            <button id="user-toggle" class="menu-toggle custom-icon-btn">
+                <i class="fas fa-user-circle hidden-icon"></i>
+            </button>
+            <button id="menu-toggle" class="menu-toggle custom-icon-btn">
+                <i class="fas fa-bars hidden-icon"></i>
+            </button>
+        </div>
+    </header>
+
+    <nav id="sidebar" class="sidebar">
+        <button class="close-btn">&times;</button>
+        <a href="index.html">Home</a> 
+        <a href="iphones.html">iPhones</a>
+        <a href="videogames.html">Video Games</a> 
+        <a href="computadores.html">Computadores</a> 
+        
+        <a href="suporte.html" id="support-menu-item-sidebar">
+             <i class="fas fa-headset" style="margin-right: 10px;"></i> 
+            Suporte
+        </a>
+        
+        <a href="#" id="cart-menu-item-sidebar">
+            <i class="fas fa-shopping-cart" style="margin-right: 10px;"></i> 
+            Carrinho (<span id="cart-count-sidebar">0</span>)
+        </a>
+    </nav>
+    
+    <section id="playstation" class="product-category">
+        <h2 class="category-title">VIDEO GAMES</h2>
+        <div class="slider-container">
+            <button class="slider-arrow prev-arrow" data-category="playstation"><span class="cyber-arrow-icon left"></span></button>
+            <div class="product-slider" data-category="playstation">
+                <div class="product-item" data-price="4500.00" data-name="Playstation 6">
+                    <img src="ps6-cyber.png" alt="Playstation 6 Cyber Edition">
+                    <h3 class="product-name-font neon-text">Playstation "6"</h3>
+                    <p>Edição Limitada.</p>
+                    <span class="price-tag">R$ 4.500,00</span>
+                    <button class="add-to-cart" data-product="ps6-cyber">
+                         <i class="fas fa-shopping-cart"></i> </button>
+                </div>
+                <div class="product-item" data-price="2999.00" data-name="XBOX Neon">
+                    <img src="xbox-neon.png" alt="XBOX Neon Edition">
+                    <h3 class="product-name-font neon-text">XBOX "Neon"</h3>
+                    <p>Edição Especial.</p>
+                    <span class="price-tag">R$ 2.999,00</span>
+                    <button class="add-to-cart" data-product="xbox-neon">
+                        <i class="fas fa-shopping-cart"></i> </button>
+                </div>
+                <div class="product-item" data-price="1200.00" data-name="Nintendo Switch 2">
+                    <img src="switch-2.png" alt="Nintendo Switch 2">
+                    <h3 class="product-name-font neon-text">Switch "2 Pro"</h3>
+                    <p>Novo Design.</p>
+                    <span class="price-tag">R$ 1.200,00</span>
+                    <button class="add-to-cart" data-product="switch-2-pro">
+                        <i class="fas fa-shopping-cart"></i> </button>
+                </div>
+            </div>
+            <button class="slider-arrow next-arrow" data-category="playstation"><span class="cyber-arrow-icon right"></span></button>
+        </div>
+    </section>
+
+    <footer class="cyber-footer credit-section-white">
+        <div class="footer-content">
+            <img src="cyber-conect-footer-logo.png" alt="Cyber Conect Logo" class="footer-logo-image">
+            <p class="copyright-info">&copy; 2025 Cyber Conect. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Conect - Computadores</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Quantico:ital,wght@0,400;0,700;1,400;1,700&family=Russo+One&family=Michroma&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="cyber-header fixed-top-bar">
+        <div class="header-left"></div>
+        <img src="cyber-conect-text-logo.png" alt="Nome da Loja Cyber Conect" class="store-name-image">
+        <div class="header-right">
+            <button id="user-toggle" class="menu-toggle custom-icon-btn">
+                <i class="fas fa-user-circle hidden-icon"></i>
+            </button>
+            <button id="menu-toggle" class="menu-toggle custom-icon-btn">
+                <i class="fas fa-bars hidden-icon"></i>
+            </button>
+        </div>
+    </header>
+
+    <nav id="sidebar" class="sidebar">
+        <button class="close-btn">&times;</button>
+        <a href="index.html">Home</a> 
+        <a href="iphones.html">iPhones</a>
+        <a href="videogames.html">Video Games</a> 
+        <a href="computadores.html">Computadores</a> 
+        
+        <a href="suporte.html" id="support-menu-item-sidebar">
+             <i class="fas fa-headset" style="margin-right: 10px;"></i> 
+            Suporte
+        </a>
+        
+        <a href="#" id="cart-menu-item-sidebar">
+            <i class="fas fa-shopping-cart" style="margin-right: 10px;"></i> 
+            Carrinho (<span id="cart-count-sidebar">0</span>)
+        </a>
+    </nav>
+    
+    <section id="pc-gamers" class="product-category">
+        <h2 class="category-title">COMPUTADORES & NOTEBOOKS</h2>
+        <div class="slider-container">
+            <button class="slider-arrow prev-arrow" data-category="pc-gamers"><span class="cyber-arrow-icon left"></span></button>
+            <div class="product-slider" data-category="pc-gamers">
+                <div class="product-item" data-price="8000.00" data-name="PC Gamer Giga-Core">
+                    <img src="pc-gamer-giga-core.png" alt="PC Gamer Giga-Core">
+                    <h3 class="product-name-font neon-text">PC Gamer "Giga-Core"</h3>
+                    <p>RTX 4090. 64GB RAM.</p>
+                    <span class="price-tag">R$ 8.000,00</span>
+                    <button class="add-to-cart" data-product="pc-giga-core">
+                        <i class="fas fa-shopping-cart"></i> </button>
+                </div>
+                <div class="product-item" data-price="3500.00" data-name="Notebook Cyber X1">
+                    <img src="notebook-cyber-x1.png" alt="Notebook Cyber X1">
+                    <h3 class="product-name-font neon-text">Notebook "Cyber X1"</h3>
+                    <p>Portátil e Potente</p>
+                    <span class="price-tag">R$ 3.500,00</span>
+                    <button class="add-to-cart" data-product="notebook-cyber">
+                        <i class="fas fa-shopping-cart"></i> </button>
+                </div>
+                <div class="product-item" data-price="5800.00" data-name="PC Gamer RGB Max">
+                    <img src="pc-gamer-rgb-max.png" alt="PC Gamer RGB Max">
+                    <h3 class="product-name-font neon-text">PC Gamer "RGB Max"</h3>
+                    <p>Full RGB. Alta Performance.</p>
+                    <span class="price-tag">R$ 5.800,00</span>
+                    <button class="add-to-cart" data-product="pc-rgb-max">
+                        <i class="fas fa-shopping-cart"></i> </button>
+                </div>
+            </div>
+            <button class="slider-arrow next-arrow" data-category="pc-gamers"><span class="cyber-arrow-icon right"></span></button>
+        </div>
+    </section>
+
+    <footer class="cyber-footer credit-section-white">
+        <div class="footer-content">
+            <img src="cyber-conect-footer-logo.png" alt="Cyber Conect Logo" class="footer-logo-image">
+            <p class="copyright-info">&copy; 2025 Cyber Conect. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

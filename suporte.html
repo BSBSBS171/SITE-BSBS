@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Conect - Suporte</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Quantico:ital,wght@0,400;0,700;1,400;1,700&family=Russo+One&family=Michroma&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* ESTILOS ESPECÍFICOS DA PÁGINA DE SUPORTE */
+        .support-container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+            text-align: center;
+            background-color: rgba(10, 10, 10, 0.9);
+            border: 2px solid var(--color-accent-blue);
+            border-radius: 10px;
+        }
+        .support-container p {
+            font-size: 1.1em;
+            margin-bottom: 25px;
+        }
+        .contact-info-block {
+            margin: 30px 0;
+            padding: 20px;
+            border: 1px solid var(--color-neon-magenta);
+            border-radius: 5px;
+            background-color: rgba(0, 0, 0, 0.5);
+        }
+        .contact-info-block h3 {
+            font-family: var(--font-store-name-cyber);
+            color: var(--color-accent-orange);
+            margin-bottom: 10px;
+        }
+        .contact-info-block a {
+            color: var(--color-accent-blue);
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        .contact-info-block a:hover {
+            color: var(--color-neon-magenta);
+        }
+        .disclaimer {
+            font-size: 0.9em;
+            color: #aaa;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="cyber-header fixed-top-bar">
+        <div class="header-left"></div>
+        <img src="cyber-conect-text-logo.png" alt="Nome da Loja Cyber Conect" class="store-name-image">
+        <div class="header-right">
+            <button id="user-toggle" class="menu-toggle custom-icon-btn">
+                <i class="fas fa-user-circle hidden-icon"></i>
+            </button>
+            <button id="menu-toggle" class="menu-toggle custom-icon-btn">
+                <i class="fas fa-bars hidden-icon"></i>
+            </button>
+        </div>
+    </header>
+
+    <nav id="sidebar" class="sidebar">
+        <button class="close-btn">&times;</button>
+        <a href="index.html">Home</a> 
+        <a href="iphones.html">iPhones</a>
+        <a href="videogames.html">Video Games</a> 
+        <a href="computadores.html">Computadores</a> 
+        
+        <a href="suporte.html" id="support-menu-item-sidebar">
+             <i class="fas fa-headset" style="margin-right: 10px;"></i> 
+            Suporte
+        </a>
+        
+        <a href="#" id="cart-menu-item-sidebar">
+            <i class="fas fa-shopping-cart" style="margin-right: 10px;"></i> 
+            Carrinho (<span id="cart-count-sidebar">0</span>)
+        </a>
+    </nav>
+    
+    <section id="support-main-content">
+        <h2 class="category-title" style="margin-top: 50px;">SUPORTE CYBER CONECT</h2>
+
+        <div class="support-container">
+            <p>
+                Precisa de ajuda com seu pedido, troca ou garantia? Entre em contato conosco através dos canais abaixo. Nossa equipe está pronta para te atender no mais alto nível de tecnologia.
+            </p>
+            
+            <div class="contact-info-block">
+                <h3><i class="fas fa-envelope"></i> E-mail</h3>
+                <p><a href="mailto:suporte@cyberconect.com">suporte@cyberconect.com</a></p>
+                <p class="disclaimer">Resposta em até 24 horas úteis.</p>
+            </div>
+
+            <div class="contact-info-block">
+                <h3><i class="fas fa-phone"></i> Telefone</h3>
+                <p><a href="tel:+5500999999999">(00) 99999-9999</a></p>
+                <p class="disclaimer">Horário de Atendimento: Segunda a Sexta, das 8h às 18h.</p>
+            </div>
+
+            <div class="contact-info-block">
+                <h3><i class="fas fa-headset"></i> Atendimento Rápido</h3>
+                <p>Para dúvidas rápidas, utilize o chat online que será implementado no canto inferior.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="cyber-footer credit-section-white">
+        <div class="footer-content">
+            <img src="cyber-conect-footer-logo.png" alt="Cyber Conect Logo" class="footer-logo-image">
+            <p class="copyright-info">&copy; 2025 Cyber Conect. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

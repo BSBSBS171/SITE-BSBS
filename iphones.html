@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Conect - iPhones</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Quantico:ital,wght@0,400;0,700;1,400;1,700&family=Russo+One&family=Michroma&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="cyber-header fixed-top-bar">
+        <div class="header-left"></div>
+        <img src="cyber-conect-text-logo.png" alt="Nome da Loja Cyber Conect" class="store-name-image">
+        <div class="header-right">
+            <button id="user-toggle" class="menu-toggle custom-icon-btn">
+                <i class="fas fa-user-circle hidden-icon"></i>
+            </button>
+            <button id="menu-toggle" class="menu-toggle custom-icon-btn">
+                <i class="fas fa-bars hidden-icon"></i>
+            </button>
+        </div>
+    </header>
+
+    <nav id="sidebar" class="sidebar">
+        <button class="close-btn">&times;</button>
+        <a href="index.html">Home</a> 
+        <a href="iphones.html">iPhones</a>
+        <a href="videogames.html">Video Games</a> 
+        <a href="computadores.html">Computadores</a> 
+        
+        <a href="suporte.html" id="support-menu-item-sidebar">
+             <i class="fas fa-headset" style="margin-right: 10px;"></i> 
+            Suporte
+        </a>
+        
+        <a href="#" id="cart-menu-item-sidebar">
+            <i class="fas fa-shopping-cart" style="margin-right: 10px;"></i> 
+            Carrinho (<span id="cart-count-sidebar">0</span>)
+        </a>
+    </nav>
+    
+    <section id="iphones" class="product-category">
+        <h2 class="category-title">IPHONES</h2>
+        <div class="slider-container">
+            <button class="slider-arrow prev-arrow" data-category="iphones"><span class="cyber-arrow-icon left"></span></button>
+            <div class="product-slider" data-category="iphones">
+                <div class="product-item" data-price="7599.00" data-name="iPhone 17 Pro">
+                    <img src="iphone-17-pro.png" alt="iPhone 17 Pro Max">
+                    <h3 class="product-name-font iphone-font neon-text">iPhone "17 Pro"</h3>
+                    <p>256GB.</p>
+                    <span class="price-tag">R$ 7.599,00</span>
+                    <button class="add-to-cart" data-product="iphone-aether">
+                        <i class="fas fa-shopping-cart"></i> </button>
+                </div>
+                <div class="product-item" data-price="3999.00" data-name="iPhone Air">
+                    <img src="iphone-air-cyber.png" alt="iPhone Air Cyber Edition">
+                    <h3 class="product-name-font iphone-font neon-text">iPhone "Air"</h3>
+                    <p>512GB</p>
+                    <span class="price-tag">R$ 3.999,00</span>
+                    <button class="add-to-cart" data-product="iphone-matrix">
+                         <i class="fas fa-shopping-cart"></i>
+                    </button>
+                </div>
+                <div class="product-item" data-price="8999.00" data-name="iPhone Ultra X">
+                    <img src="iphone-ultra-x.png" alt="iPhone Ultra X - Neon Edition">
+                    <h3 class="product-name-font iphone-font neon-text">iPhone "Ultra X"</h3>
+                    <p>1TB. Neon.</p>
+                    <span class="price-tag">R$ 8.999,00</span>
+                    <button class="add-to-cart" data-product="iphone-ultra-x">
+                         <i class="fas fa-shopping-cart"></i>
+                    </button>
+                </div>
+            </div>
+            <button class="slider-arrow next-arrow" data-category="iphones"><span class="cyber-arrow-icon right"></span></button>
+        </div>
+    </section>
+
+    <footer class="cyber-footer credit-section-white">
+        <div class="footer-content">
+            <img src="cyber-conect-footer-logo.png" alt="Cyber Conect Logo" class="footer-logo-image">
+            <p class="copyright-info">&copy; 2025 Cyber Conect. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

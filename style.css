@@ -1,0 +1,446 @@
+/* Paleta de Cores Cyber Conect */
+:root {
+    --color-dark: #0a0a0a;
+    --color-background-dark: #000000; 
+    --color-accent-blue: rgb(79, 195, 203); /* AZUL CLARO (Ciano) */
+    --color-accent-orange: rgb(255, 128, 93); /* LARANJA DA LOGO (Hover Alt) */
+    --color-neon-line: #ff6600; /* LARANJA NEON PARA LINHAS E TEXTOS DE DESTAQUE */
+    --color-text-light: #f0f0f0;
+    --color-text-dark: #333333; 
+    
+    /* Fontes */
+    --font-store-name-cyber: 'Audiowide', sans-serif;
+    --font-product-name: 'Quantico', sans-serif;
+    --font-iphone-name: 'Oxanium', sans-serif;
+    --font-secondary: 'Michroma', sans-serif;
+    
+    --header-height: 90px; /* AUMENTADO NOVAMENTE */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-secondary);
+    background-color: var(--color-background-dark); 
+    color: var(--color-text-light);
+    line-height: 1.6;
+    
+    /* IMAGEM DE FUNDO: cyber-fios.png */
+    background-image: url('cyber-fios.png'); 
+    background-size: cover; 
+    background-attachment: fixed;
+    background-position: center center;
+    
+    /* MARGEM PARA CONTEÚDO NÃO FICAR ESCONDIDO PELO HEADER FIXO */
+    padding-top: var(--header-height); 
+}
+
+/* ---------------------------------- */
+/* --- Cabeçalho (Header Fixo) --- */
+/* ---------------------------------- */
+
+.cyber-header {
+    background: rgba(0, 0, 0, 0.95); 
+    padding: 8px 15px; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    z-index: 1000; 
+    border-bottom: 2px solid var(--color-neon-line); 
+    height: var(--header-height); 
+}
+
+.fixed-top-bar {
+    position: fixed;
+    top: 0; 
+    left: 0;
+}
+
+/* Logo Central - AUMENTANDO O TAMANHO */
+.store-name-image {
+    max-width: 320px; /* AUMENTADO MAIS */
+    height: 75px; /* AUMENTADO MAIS */
+    width: auto; 
+    object-fit: contain;
+    flex-grow: 1; 
+    display: block; 
+}
+
+/* NOVO: Diminuir a distância entre os ícones de menu/usuário */
+.header-right {
+    display: flex;
+    gap: 5px; /* Reduz o espaçamento entre os botões */
+}
+
+/* ÍCONES PERSONALIZADOS - TROCANDO PARA IMAGENS */
+.custom-icon-btn {
+    width: 55px; /* Ajuste no tamanho do botão */
+    height: 55px; /* Ajuste no tamanho do botão */
+    background-color: transparent; 
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    /* Adicionado para suportar imagens */
+    background-size: 80%; 
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.custom-icon-btn i {
+    display: none; /* Esconde o ícone Font Awesome */
+}
+
+/* NOVO: Estilos para as imagens (Assumindo que os arquivos existem) */
+#user-toggle {
+    background-image: url('user-icon.png'); 
+    filter: drop-shadow(0 0 7px var(--color-neon-line));
+}
+#menu-toggle {
+    background-image: url('menu-icon.png'); 
+    filter: drop-shadow(0 0 7px var(--color-neon-line));
+}
+.hidden-icon {
+    display: none; /* Garante que os <i> não apareçam */
+}
+
+/* ---------------------------------- */
+/* --- Carrossel Principal / Hero --- */
+/* ---------------------------------- */
+
+.main-carousel-section {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    margin-top: calc(-1 * var(--header-height)); 
+    padding-top: var(--header-height); 
+}
+
+.carousel-wrapper {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.carousel-slide {
+    min-width: 100%; 
+    box-sizing: border-box; 
+    position: relative;
+}
+
+.clickable-slide {
+    cursor: pointer;
+}
+
+.hero-content-wrapper, .promo-banner-wrapper {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    padding-top: 10px; 
+    min-height: 40vh;
+}
+
+/* Tamanho unificado para as imagens do carrossel (40vh, cover) */
+.hero-main-image, .promo-image {
+    width: 100%;
+    max-width: 100vw;
+    height: 40vh; 
+    object-fit: cover; /* Garante que a imagem de promoções preencha o mesmo espaço */
+    display: block;
+}
+
+/* REMOVIDO: Estilo para a barra de timer */
+.promo-timer-bar {
+    display: none; 
+}
+
+
+/* ---------------------------------- */
+/* --- Produtos e Slider (Geral) --- */
+/* ---------------------------------- */
+
+.product-category {
+    padding: 40px 0;
+    text-align: center;
+}
+
+.category-title {
+    font-family: var(--font-store-name-cyber);
+    font-size: 2em;
+    color: var(--color-accent-blue);
+    margin-bottom: 30px;
+    text-shadow: 0 0 10px var(--color-accent-blue); 
+}
+
+/* CONTAINER DAS SETAS E SLIDER */
+.slider-container {
+    position: relative; 
+    margin: 0 auto;
+    max-width: 90%; 
+}
+
+/* NOVO: Estilos para posicionar as setas nos cantos da tela */
+.slider-container {
+    max-width: 100%; /* Ajuste para ocupar a largura total do viewport */
+    padding: 0 50px; /* Adiciona padding para as setas ficarem nos cantos */
+}
+
+.product-slider {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding: 10px 0;
+}
+
+.slider-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.7);
+    border: 1px solid var(--color-neon-line);
+    color: var(--color-neon-line);
+    padding: 10px;
+    z-index: 50;
+    cursor: pointer;
+    border-radius: 5px;
+    opacity: 0.8;
+    transition: opacity 0.3s;
+}
+
+.slider-arrow:hover {
+    opacity: 1;
+    background: rgba(0, 0, 0, 0.9);
+}
+
+.prev-arrow {
+    left: 0; /* Alinha no canto esquerdo */
+}
+
+.next-arrow {
+    right: 0; /* Alinha no canto direito */
+}
+
+.cyber-arrow-icon {
+    font-size: 1.5em; 
+    display: block; 
+}
+.cyber-arrow-icon.left::before {
+    content: '<';
+}
+.cyber-arrow-icon.right::before {
+    content: '>';
+}
+
+.product-item {
+    min-width: 250px; 
+    margin: 0 10px; 
+    padding: 15px;
+    background-color: rgba(10, 10, 10, 0.8); 
+    border: 1px solid var(--color-neon-line); 
+    border-radius: 10px;
+    scroll-snap-align: start;
+    position: relative;
+}
+
+.product-item img {
+    max-height: 150px; 
+    max-width: 100%; 
+    width: auto; 
+    object-fit: contain; 
+    margin: 0 auto 10px auto;
+    display: block; 
+}
+
+/* Estilização Neon */
+.neon-text {
+    font-family: var(--font-product-name);
+    color: var(--color-neon-line); 
+    text-shadow: 0 0 5px var(--color-neon-line), 0 0 10px var(--color-neon-line); 
+}
+
+/* ---------------------------------- */
+/* --- Footer (Muito Reduzido) --- */
+/* ---------------------------------- */
+
+.credit-section-white {
+    background-color: rgba(255, 255, 255, 0.05); /* Fundo sutil */
+    color: var(--color-text-light); 
+    padding: 10px 15px; /* Reduzido */
+    margin-top: 20px;
+    border-top: 1px solid var(--color-accent-blue); /* Linha fina */
+    box-shadow: none; 
+    font-size: 0.8em; 
+    text-align: center;
+}
+
+.footer-content {
+    max-width: 90%; 
+    margin: 0 auto;
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer-logo-image {
+    max-width: 150px; /* Reduzido */
+    width: 100%; 
+    height: auto;
+    margin-bottom: 5px; /* Reduzido */
+    object-fit: contain;
+    display: block; 
+}
+
+/* Esconde as informações de contato e mídias sociais para diminuir */
+.footer-details, .contact-info, .social-media {
+    display: none; 
+}
+
+.copyright-info {
+    font-size: 0.8em; 
+    margin-top: 5px; /* Reduzido */
+}
+
+/* ---------------------------------- */
+/* --- Sidebar --- */
+/* ---------------------------------- */
+
+.sidebar {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 2000;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.95);
+    overflow-x: hidden;
+    padding-top: 60px;
+    transition: 0.5s;
+    border-right: 3px solid var(--color-neon-line); 
+    box-shadow: 2px 0 15px var(--color-neon-line); 
+}
+
+.sidebar a {
+    padding: 15px 15px 15px 32px;
+    text-decoration: none;
+    font-size: 1.2em;
+    color: var(--color-text-light);
+    display: block;
+    transition: 0.3s;
+    font-family: var(--font-product-name);
+}
+
+.sidebar a:hover {
+    color: var(--color-neon-line); 
+    background-color: #1a1a1a;
+}
+
+.sidebar .close-btn {
+    position: absolute;
+    top: 10px;
+    right: 25px;
+    font-size: 36px;
+    margin-left: 50px;
+    color: var(--color-neon-line); 
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* REMOVIDO: Estilo para o link de promoção na sidebar */
+.sidebar-promo-img-link {
+    display: none;
+}
+
+/* REMOVIDO: Estilo da seção de suporte do Index */
+.support-section {
+    display: none;
+}
+
+/* ---------------------------------- */
+/* --- Modal de Pagamento (NOVO) --- */
+/* ---------------------------------- */
+
+.cyber-modal {
+    display: none; 
+    position: fixed; 
+    z-index: 3000; 
+    left: 0;
+    top: 0;
+    width: 100%; 
+    height: 100%; 
+    overflow: auto; 
+    background-color: rgba(0, 0, 0, 0.8); 
+}
+
+.cyber-modal-content {
+    background-color: var(--color-dark);
+    margin: 10% auto; 
+    padding: 25px;
+    border: 3px solid var(--color-accent-blue);
+    width: 80%; 
+    max-width: 600px;
+    border-radius: 10px;
+    box-shadow: 0 0 30px rgba(79, 195, 203, 0.5);
+    position: relative;
+}
+
+.close-modal-btn {
+    color: var(--color-neon-line);
+    float: right;
+    font-size: 36px;
+    font-weight: bold;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.close-modal-btn:hover,
+.close-modal-btn:focus {
+    color: #fff;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+#cart-items-container {
+    margin: 20px 0;
+    padding: 10px;
+    border-top: 1px dashed var(--color-neon-line);
+    border-bottom: 1px dashed var(--color-neon-line);
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.cart-list {
+    list-style: none;
+}
+
+.cart-item-display {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px dotted rgba(255, 255, 255, 0.2);
+    font-family: var(--font-secondary);
+}
+
+.cart-summary {
+    text-align: right;
+    margin-top: 20px;
+    font-size: 1.3em;
+    font-family: var(--font-store-name-cyber);
+    color: var(--color-accent-blue);
+}
+
+#checkout-btn {
+    margin-top: 15px;
+    padding: 12px 25px !important;
+    font-size: 1.1em;
+    width: 100% !important;
+    font-family: var(--font-secondary) !important;
+}

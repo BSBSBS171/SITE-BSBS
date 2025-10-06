@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Conect</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Quantico:ital,wght@0,400;0,700;1,400;1,700&family=Russo+One&family=Michroma&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="cyber-header fixed-top-bar">
+        
+        <div class="header-left">
+            </div>
+        
+        <img src="cyber-conect-text-logo.png" alt="Nome da Loja Cyber Conect" class="store-name-image">
+
+        <div class="header-right">
+            <button id="user-toggle" class="menu-toggle custom-icon-btn">
+                <i class="fas fa-user-circle hidden-icon"></i>
+            </button>
+            
+            <button id="menu-toggle" class="menu-toggle custom-icon-btn">
+                <i class="fas fa-bars hidden-icon"></i>
+            </button>
+        </div>
+    </header>
+
+    <nav id="sidebar" class="sidebar">
+        <button class="close-btn">&times;</button>
+        <a href="index.html">Home</a> 
+        <a href="iphones.html">iPhones</a>
+        <a href="videogames.html">Video Games</a> 
+        <a href="computadores.html">Computadores</a> 
+        <a href="suporte.html" id="support-menu-item-sidebar">
+             <i class="fas fa-headset" style="margin-right: 10px;"></i> 
+            Suporte
+        </a>
+        
+        <a href="#" id="cart-menu-item-sidebar">
+            <i class="fas fa-shopping-cart" style="margin-right: 10px;"></i> 
+            Carrinho (<span id="cart-count-sidebar">0</span>)
+        </a>
+    </nav>
+    
+    <section id="main-carousel" class="main-carousel-section">
+        <div class="carousel-wrapper">
+            <div class="carousel-slide active-slide">
+                <div class="hero-content-wrapper clickable-slide" data-target-url="iphones.html">
+                    <div class="cyber-highlight-box">
+                        <img src="hero-phones.png" alt="Destaque de Produtos Cyber Conect" class="hero-main-image">
+                        <div class="cyber-circuit-overlay"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-slide">
+                <div class="promo-banner-wrapper clickable-slide" data-target-url="#promocoes">
+                    <img src="kabum-promo-reference.png" alt="Promoção do dia" class="promo-image">
+                    </div>
+            </div>
+
+            <div class="carousel-slide">
+                <div class="hero-content-wrapper clickable-slide" data-target-url="videogames.html">
+                    <div class="cyber-highlight-box">
+                        <img src="hero-videogames.png" alt="Destaque de Video Games" class="hero-main-image">
+                        <div class="cyber-circuit-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="iphones" class="product-category">
+        <h2 class="category-title">IPHONES</h2>
+        <div class="slider-container">
+            <button class="slider-arrow prev-arrow" data-category="iphones"><span class="cyber-arrow-icon left"></span></button>
+            <div class="product-slider" data-category="iphones">
+                <div class="product-item" data-price="7599.00" data-name="iPhone 17 Pro">
+                    <img src="iphone-17-pro.png" alt="iPhone 17 Pro Max">
+                    <h3 class="product-name-font iphone-font neon-text">iPhone "17 Pro"</h3>
+                    <p>256GB.</p>
+                    <span class="price-tag">R$ 7.599,00</span>
+                    <button class="add-to-cart" data-product="iphone-aether">
+                        <i class="fas fa-shopping-cart"></i> </button>
+                </div>
+                <div class="product-item" data-price="3999.00" data-name="iPhone Air">
+                    <img src="iphone-air-cyber.png" alt="iPhone Air Cyber Edition">
+                    <h3 class="product-name-font iphone-font neon-text">iPhone "Air"</h3>
+                    <p>512GB</p>
+                    <span class="price-tag">R$ 3.999,00</span>
+                    <button class="add-to-cart" data-product="iphone-matrix">
+                         <i class="fas fa-shopping-cart"></i>
+                    </button>
+                </div>
+                <div class="product-item" data-price="8999.00" data-name="iPhone Ultra X">
+                    <img src="iphone-ultra-x.png" alt="iPhone Ultra X - Neon Edition">
+                    <h3 class="product-name-font iphone-font neon-text">iPhone "Ultra X"</h3>
+                    <p>1TB. Neon.</p>
+                    <span class="price-tag">R$ 8.999,00</span>
+                    <button class="add-to-cart" data-product="iphone-ultra-x">
+                         <i class="fas fa-shopping-cart"></i>
+                    </button>
+                </div>
+            </div>
+            <button class="slider-arrow next-arrow" data-category="iphones"><span class="cyber-arrow-icon right"></span></button>
+        </div>
+    </section>
+
+    <section id="playstation" class="product-category">
+        <h2 class="category-title">VIDEO GAMES</h2>
+        <div class="slider-container">
+            <button class="slider-arrow prev-arrow" data-category="playstation"><span class="cyber-arrow-icon left"></span></button>
+            <div class="product-slider" data-category="playstation">
+                <div class="product-item" data-price="4500.00" data-name="Playstation 5">
+                    <img src="ps5-cyber.png" alt="Playstation 5 Cyber Edition">
+                    <h3 class="product-name-font neon-text">Playstation "5"</h3>
+                    <p>Edição Ilimitada.</p>
+                    <span class="price-tag">R$ 4.500,00</span>
+                    <button class="add-to-cart" data-product="ps5-cyber">
+                         <i class="fas fa-shopping-cart"></i> </button>
+                </div>
+                <div class="product-item" data-price="2999.00" data-name="XBOX Neon">
+                    <img src="xbox-neon.png" alt="XBOX Neon Edition">
+                    <h3 class="product-name-font neon-text">XBOX "Neon"</h3>
+                    <p>Edição Especial.</p>
+                    <span class="price-tag">R$ 2.999,00</span>
+                    <button class="add-to-cart" data-product="xbox-neon">
+                        <i class="fas fa-shopping-cart"></i> </button>
+                </div>
+                <div class="product-item" data-price="1200.00" data-name="Nintendo Switch 2">
+                    <img src="switch-2.png" alt="Nintendo Switch 2">
+                    <h3 class="product-name-font neon-text">Switch "2 Pro"</h3>
+                    <p>Novo Design.</p>
+                    <span class="price-tag">R$ 1.200,00</span>
+                    <button class="add-to-cart" data-product="switch-2-pro">
+                        <i class="fas fa-shopping-cart"></i> </button>
+                </div>
+            </div>
+            <button class="slider-arrow next-arrow" data-category="playstation"><span class="cyber-arrow-icon right"></span></button>
+        </div>
+    </section>
+    
+    <section id="pc-gamers" class="product-category">
+        <h2 class="category-title">COMPUTADORES & NOTEBOOKS</h2>
+        <div class="slider-container">
+            <button class="slider-arrow prev-arrow" data-category="pc-gamers"><span class="cyber-arrow-icon left"></span></button>
+            <div class="product-slider" data-category="pc-gamers">
+                <div class="product-item" data-price="8000.00" data-name="PC Gamer Giga-Core">
+                    <img src="pc-gamer-giga-core.png" alt="PC Gamer Giga-Core">
+                    <h3 class="product-name-font neon-text">PC Gamer "Giga-Core"</h3>
+                    <p>RTX 4090. 64GB RAM.</p>
+                    <span class="price-tag">R$ 8.000,00</span>
+                    <button class="add-to-cart" data-product="pc-giga-core">
+                        <i class="fas fa-shopping-cart"></i> </button>
+                </div>
+                <div class="product-item" data-price="3500.00" data-name="Notebook Cyber X1">
+                    <img src="notebook-cyber-x1.png" alt="Notebook Cyber X1">
+                    <h3 class="product-name-font neon-text">Notebook "Cyber X1"</h3>
+                    <p>Portátil e Potente</p>
+                    <span class="price-tag">R$ 3.500,00</span>
+                    <button class="add-to-cart" data-product="notebook-cyber">
+                        <i class="fas fa-shopping-cart"></i> </button>
+                </div>
+                <div class="product-item" data-price="5800.00" data-name="PC Gamer RGB Max">
+                    <img src="pc-gamer-rgb-max.png" alt="PC Gamer RGB Max">
+                    <h3 class="product-name-font neon-text">PC Gamer "RGB Max"</h3>
+                    <p>Full RGB. Alta Performance.</p>
+                    <span class="price-tag">R$ 5.800,00</span>
+                    <button class="add-to-cart" data-product="pc-rgb-max">
+                        <i class="fas fa-shopping-cart"></i> </button>
+                </div>
+            </div>
+            <button class="slider-arrow next-arrow" data-category="pc-gamers"><span class="cyber-arrow-icon right"></span></button>
+        </div>
+    </section>
+    
+    <section id="promocoes" class="product-category promotion-section-style">
+        <h2 class="category-title neon-text-alt">🔥 PROMOÇÕES CYBER 🔥</h2>
+        <div class="slider-container">
+            <button class="slider-arrow prev-arrow" data-category="promocoes"><span class="cyber-arrow-icon left"></span></button>
+            <div class="product-slider" data-category="promocoes">
+                <div class="product-item promotion-item" data-price="699.00" data-name="Mousepad Hyper X">
+                    <img src="mousepad-hyperx.png" alt="Mousepad Hyper X">
+                    <h3 class="product-name-font neon-text">Mousepad "Hyper X"</h3>
+                    <p>Melhor do Mercado! **50% OFF**</p>
+                    <span class="price-tag">DE R$ 139,00 POR **R$ 69,90**</span>
+                    <button class="add-to-cart neon-button-style-alt" data-product="mousepad-promo">
+                        <i class="fas fa-shopping-cart"></i> </button>
+                </div>
+                <div class="product-item promotion-item" data-price="4900.00" data-name="PC Gamer Old">
+                    <img src="pc-gamer-old.png" alt="PC Gamer Antigo">
+                    <h3 class="product-name-font neon-text">PC "Cyber Legacy"</h3>
+                    <p>Ótimo custo-benefício! **30% OFF**</p>
+                    <span class="price-tag">DE R$ 7.000,00 POR **R$ 4.900,00**</span>
+                    <button class="add-to-cart neon-button-style-alt" data-product="pc-promocao">
+                        <i class="fas fa-shopping-cart"></i> </button>
+                </div>
+            </div>
+            <button class="slider-arrow next-arrow" data-category="promocoes"><span class="cyber-arrow-icon right"></span></button>
+        </div>
+    </section>
+
+    <footer class="cyber-footer credit-section-white">
+        <div class="footer-content">
+            <img src="cyber-conect-footer-logo.png" alt="Cyber Conect Logo" class="footer-logo-image">
+            <p class="copyright-info">&copy; 2025 Cyber Conect. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
